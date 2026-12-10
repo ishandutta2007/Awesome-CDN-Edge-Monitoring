@@ -177,3 +177,21 @@ Below is a detailed comparison of commercial CDN Analytics, Digital Experience M
 | **[open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector)** | [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) | 🔗 **Vendor-Neutral Telemetry** | Receives, processes, and exports W3C Trace Context, edge metrics, and logs across multi-CDN architectures. |
 | **[sitespeedio/sitespeed.io](https://github.com/sitespeedio/sitespeed.io)** | [![GitHub stars](https://img.shields.io/github/stars/sitespeedio/sitespeed.io?style=social&color=white)](https://github.com/sitespeedio/sitespeed.io/stargazers) | 🚀 **Web Performance & Core Web Vitals** | Synthetic browser testing suite measuring TTFB, LCP, INP, and CDN cache efficiency across global regions. |
 | **[jsdelivr/globalping](https://github.com/jsdelivr/globalping)** | [![GitHub stars](https://img.shields.io/github/stars/jsdelivr/globalping?style=social&color=white)](https://github.com/jsdelivr/globalping/stargazers) | 🌍 **Distributed Edge Probe Network** | Open-source global network of probes for running `ping`, `traceroute`, `dns`, and `http` tests from thousands of locations. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-CDN-Edge-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-CDN-Edge-Monitoring&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome CDN & Edge Monitoring**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute your favorite edge monitoring tools
+- 📢 **Share** it with your team and the broader DevOps / SRE community
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutaa2007)

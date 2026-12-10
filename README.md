@@ -25,99 +25,53 @@
 
 > 🌟 A curated directory of leading enterprise Treasury Management Systems (TMS), cash flow forecasting SaaS platforms, and open-source accounting, ledger, and liquidity automation software.
 
-
-
 ---
-
-
 
 ## 📌 Overview
 
-
-
 As global enterprises and agile finance teams move away from static spreadsheets toward real-time liquidity visibility, **Cash Flow & Treasury Management Systems (TMS)** have become mission-critical infrastructure. Modern stacks unify multi-bank APIs, SWIFT/ISO 20022 connectivity, automated cash positioning, FX risk hedging, and AI-driven working capital forecasting.
-
-
 
 This repository tracks the modern treasury and cash management ecosystem across two distinct layers:
 
 - ☁️ **SaaS / Hosted Platforms**: Enterprise Treasury Management Systems (TMS) and mid-market API-native cash flow forecasting platforms (e.g., Kyriba, Trovata, GTreasury, HighRadius, Agicap, Tesorio).
-
 - 🛠️ **Open-Source GitHub Projects**: Self-hosted ERP treasury modules, programmable double-entry ledgers, multi-bank reconciliation engines, automated cash-sweep frameworks, and financial forecasting toolkits.
 
-
-
 ---
-
-
 
 ## 📑 Table of Contents
 
 
-
 - [💡 Core Treasury & Cash Flow Concepts](#-core-treasury--cash-flow-concepts)
-
 - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-
   - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-
 - [📈 Star History](#-star-history)
-
 - [💖 Support](#-support)
-
 - [🤝 How to Contribute](#-how-to-contribute)
-
 - [⚖️ Disclaimer](#️-disclaimer)
 
-
-
 ---
-
-
 
 ## 💡 Core Treasury & Cash Flow Concepts
 
-
-
 | Concept / Standard | Full Form / Domain | Primary Focus |
-
 |:---|:---|:---|
-
 | **TMS / TRM** | Treasury & Risk Management System | 🏦 Centralized platform managing corporate cash positioning, debt/investments, FX hedging, and intercompany netting. |
-
 | **13-Week Cash Forecast** | Direct Rolling Liquidity Forecast | 📅 Granular weekly cash inflow/outflow modeling used by CFOs and treasurers to monitor short-term runway and covenant headroom. |
-
 | **Open Banking & ISO 20022** | Modern Bank Connectivity (`camt.053`, `pain.001`, APIs) | 🔗 Real-time multi-bank balance aggregation and payment initiation replacing legacy manual portal logins and batch files. |
 
-
-
 ---
-
-
 
 ## 📊 Sector Overview & Market Dynamics
 
-
-
 > The global Treasury Management System (TMS) and cash management software market is valued at approximately **$12.97 billion** in 2026 and is projected to reach **$23.75 billion by 2035** (growing at a **6.95% CAGR**), while the broader treasury management services market exceeds **$76.1 billion**. Enterprise incumbents (**Kyriba**, **GTreasury**, **SAP**, **ION**) dominate complex multi-entity SWIFT operations, while API-native challengers (**Trovata**, **Agicap**, **Tesorio**) and open-source ERP/ledger stacks (**ERPNext**, **Odoo**, **Formance**, **Actual**) are rapidly capturing mid-market and developer-led finance teams.
-
-
 
 ---
 
-
-
 ## ☁️ SaaS / Hosted Platforms
 
-
-
 Below is a detailed comparison of commercial Treasury Management Systems (TMS) and cash flow forecasting platforms. Companies are **sorted by size (valuation/funding/parent scale, descending)**:
-
-
 
 | Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Bank & ERP Connectivity | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
 |:---|:---|:---|:---|:---|:---|
@@ -132,21 +86,12 @@ Below is a detailed comparison of commercial Treasury Management Systems (TMS) a
 | **[Float](https://floatapp.com)** | **Bootstrapped / Profitable** (~$5M+ ARR, UK-based) | 📈 Visual short-to-medium-term cash flow forecasting, scenario modeling, and budget-vs-actuals tracking for SMEs. | QuickBooks Online, Xero, FreeAgent | **$59/month** (Essential plan; $99/mo Pro; $199/mo Enterprise, billed annually) | **14-day free trial** with full access to live accounting sync and scenario builder |
 | **[Pulse](https://pulseapp.com)** | **Bootstrapped / Indie** (Profitable SMB SaaS) | 💓 Straightforward daily/weekly cash flow projection, scenario testing, and financial clarity for small businesses. | QuickBooks Online (or standalone manual/CSV cash ledger) | **$29/month** (Solo plan for 1 user & 1 account; $59/mo Small Business) | **30-day free trial** with full access to cash flow projections and reporting |
 
-
 ---
-
-
 
 ## 🛠️ Open-Source GitHub Projects
 
-
-
 An exhaustive directory of open-source ERP systems, programmable ledgers, self-hosted cash flow managers, bank connectivity tools, and financial forecasting engines for building sovereign treasury infrastructure.
 
-
-
 ### 🌟 Top Open-Source Repositories (Ranked by Stars)
-
-
 
 Every repository below is **sorted by live GitHub Stars_Count in descending order** and features a social Stars_Badge directly linking to its stargazers page:

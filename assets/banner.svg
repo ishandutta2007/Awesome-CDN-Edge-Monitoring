@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="50%" stop-color="#111c3a" />
+      <stop offset="100%" stop-color="#0b1528" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated background orbs (behind foreground text) -->
+  <circle cx="200" cy="90" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="220" r="160" fill="url(#orb2)">
+    <animate attributeName="cy" values="220;170;220" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated edge telemetry pulse line at the bottom -->
+  <path d="M 60 275 L 260 275 L 290 255 L 320 290 L 350 265 L 380 275 L 820 275 L 850 252 L 880 292 L 910 265 L 940 275 L 1140 275"
+        fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+    <animate attributeName="stroke-dasharray" values="0,1200;1200,0" dur="4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Animated edge PoP nodes in corners -->
+  <g opacity="0.75">
+    <circle cx="110" cy="70" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1090" cy="70" r="5" fill="#34d399">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g transform="translate(600, 125)" text-anchor="middle">
+    <text x="0" y="0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome CDN &amp; Edge Monitoring
+    </text>
+    <rect x="-220" y="16" width="440" height="4" rx="2" fill="url(#accentGrad)" />
+    <text x="0" y="54" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">
+      Cache Hit Ratio (CHR) • Real User Monitoring (RUM) • Global Edge Observability
+    </text>
+  </g>
+
+  <!-- Feature pills (positioned below subtitle, never overlapping title) -->
+  <g transform="translate(600, 222)" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="-330" y="-16" width="150" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="-255" y="4" fill="#38bdf8">Synthetic Probes</text>
+
+    <rect x="-155" y="-16" width="150" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-width="1.2" />
+    <text x="-80" y="4" fill="#818cf8">Edge Log Streams</text>
+
+    <rect x="20" y="-16" width="150" height="30" rx="15" fill="#0f172a" stroke="#34d399" stroke-width="1.2" />
+    <text x="95" y="4" fill="#34d399">Core Web Vitals</text>
+
+    <rect x="195" y="-16" width="150" height="30" rx="15" fill="#0f172a" stroke="#f472b6" stroke-width="1.2" />
+    <text x="270" y="4" fill="#f472b6">Open-Source Tools</text>
+  </g>
+</svg>

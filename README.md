@@ -1,6 +1,6 @@
 # Awesome-CDN-Edge-Monitoring
 <p align="center">
-  <img src="assets/banner.svg" alt="Awesome Cash Flow &amp; Treasury Management Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Awesome CDN &amp; Edge Monitoring Banner" width="100%" />
 </p>
 
 # Awesome-CDN-Edge-Monitoring
@@ -158,3 +158,22 @@ Below is a detailed comparison of commercial CDN Analytics, Digital Experience M
 | **[Sumo Logic](https://sumologic.com)** | **$1.7B Acquisition Scale** (Acquired by Francisco Partners) | 🔍 Cloud-native log analytics and SIEM platform offering turnkey apps for Fastly, Akamai, Cloudflare, and CloudFront cache/WAF telemetry. | Fastly, Cloudflare, Akamai, AWS CloudFront, Imperva, S3 log collectors | **Usage-based** (Tiered by daily log ingest volume and analytics scan credits; Essentials & Enterprise) | **Permanent Free Tier**: Free plan up to **1 GB/day** log ingest with 7-day retention + **30-day trial** |
 
 | **[Fastly Observability](https://fastly.com)** | **~$1B+ Public Market Cap** (NYSE: FSLY) | 🚀 Real-time edge visibility delivering per-second cache hit ratio, origin latency, status code metrics, and 30+ real-time log streaming endpoints. | Native Fastly CDN, Compute@Edge, Next-Gen WAF, OTLP, Datadog, Splunk, S3, BigQuery | **Usage-based** (Starts at **$50/month** minimum usage commitment across bandwidth, requests & logging) | **Permanent Free Tier**: Free developer account with **$50/month in free traffic/compute credits** |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category & Focus | Key CDN & Edge Capabilities |
+|:---|:---|:---|:---|
+| **[grafana/grafana](https://github.com/grafana/grafana)** | [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | 📊 **Observability Dashboards** | Unified visualization for Cloudflare, Fastly, Akamai, Prometheus, and ClickHouse edge metrics. |
+| **[louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)** | [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers) | 🟢 **Self-Hosted Uptime & HTTP Probing** | Multi-protocol HTTP(s), TCP, DNS, and Ping monitoring for edge endpoints with status pages and alerts. |
+| **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** | [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers) | ⚡ **Real-Time Edge Log Analytics DB** | High-throughput columnar database widely used to store and query billions of CDN access logs in real time. |
+| **[vectordotdev/vector](https://github.com/vectordotdev/vector)** | [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers) | 📡 **Edge Log & Metric Pipeline** | High-performance observability router for ingesting, transforming, and streaming CDN/edge logs to ClickHouse, S3, or Datadog. |
+| **[TwiN/gatus](https://github.com/TwiN/gatus)** | [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers) | 🔍 **Automated Health & Edge Status** | Developer-oriented health dashboard for HTTP, DNS, ICMP, and TLS certificate checks across edge PoPs. |
+| **[fluent/fluent-bit](https://github.com/fluent/fluent-bit)** | [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers) | 🪵 **Lightweight Log Processor** | Fast, low-footprint log and metrics forwarder for edge nodes, Kubernetes ingress, and CDN log pipelines. |
+| **[prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter)** | [![GitHub stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers) | 🛰️ **Synthetic Blackbox Probing** | Prometheus exporter for probing CDN endpoints over HTTP, HTTPS, DNS, TCP, and ICMP with TLS/latency metrics. |
+| **[open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector)** | [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) | 🔗 **Vendor-Neutral Telemetry** | Receives, processes, and exports W3C Trace Context, edge metrics, and logs across multi-CDN architectures. |
+| **[sitespeedio/sitespeed.io](https://github.com/sitespeedio/sitespeed.io)** | [![GitHub stars](https://img.shields.io/github/stars/sitespeedio/sitespeed.io?style=social&color=white)](https://github.com/sitespeedio/sitespeed.io/stargazers) | 🚀 **Web Performance & Core Web Vitals** | Synthetic browser testing suite measuring TTFB, LCP, INP, and CDN cache efficiency across global regions. |
+| **[jsdelivr/globalping](https://github.com/jsdelivr/globalping)** | [![GitHub stars](https://img.shields.io/github/stars/jsdelivr/globalping?style=social&color=white)](https://github.com/jsdelivr/globalping/stargazers) | 🌍 **Distributed Edge Probe Network** | Open-source global network of probes for running `ping`, `traceroute`, `dns`, and `http` tests from thousands of locations. |

@@ -120,29 +120,17 @@ Below is a detailed comparison of commercial Treasury Management Systems (TMS) a
 
 
 | Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Bank & ERP Connectivity | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-
 |:---|:---|:---|:---|:---|:---|
-
 | **[Sage Cash Management (Intacct)](https://sage.com)** | **~$13B+ Market Cap** (FTSE 100 public parent, Sage Group) | 🏢 Automated bank feeds, multi-entity reconciliation, and cash visibility integrated directly into Sage Intacct ERP. | 10,000+ global banks via Open Banking, Yodlee, & direct feeds | **Quote-based** (Starts ~$9,000–$15,000+/yr bundled with Sage Intacct Core) | **No permanent free tier**; interactive guided product tour and sandbox demo upon request |
-
 | **[HighRadius Treasury](https://www.highradius.com)** | **$3.1B Valuation** ($475M+ VC raised, Series C unicorn) | 🤖 AI-driven cash forecasting (AutoML), LiveCube modeling, and tight Order-to-Cash (AR/AP) working capital sync. | BAI2, MT940, `camt.053`, SAP, Oracle, NetSuite, Workday, Dynamics | **Quote-based** (~$35,000–$95,000+/yr subscription + implementation) | **No permanent free tier**; custom enterprise proof-of-value & ROI assessment |
-
 | **[Kyriba](https://kyriba.com)** | **$1.2B+ Valuation** (Bridgepoint majority-backed; 2,500+ enterprise clients) | 🌐 Full-stack enterprise liquidity, global payment hub, FX/interest rate risk hedging, and in-house banking. | SWIFT, EBICS, H2H SFTP, 2,500+ bank APIs, SAP, Oracle, NetSuite | **Quote-based** (~$45,000–$120,000+/yr + $50k+ implementation) | **No permanent free tier**; sales-led tailored enterprise sandbox demo |
-
 | **[GTreasury](https://gtreasury.com)** | **~$1B+ Scale** (Acquired by Ripple; backed by Hg Capital) | 💎 Comprehensive cash positioning, debt & investment tracking, commodity/FX risk management, and digital liquidity. | SWIFT Alliance/Lite2, H2H SFTP, bank APIs, SAP, NetSuite, Workday | **Quote-based** (~$40,000–$110,000+/yr + implementation) | **No permanent free tier**; customized corporate treasury demo environment |
-
 | **[Agicap](https://agicap.com)** | **~$500M+ Est. Valuation** ($121M+ raised, Series B/C) | 📊 Real-time cash flow monitoring, 13-week rolling forecasting, scenario planning, and AP/AR automation for SMBs & mid-market. | PSD2 / Open Banking APIs, EBICS, NetSuite, Sage, QuickBooks, Xero | **Quote-based** (Starts ~$4,000–$10,000+/yr depending on entities & modules) | **No permanent free tier**; free personalized demo and interactive cash flow simulation |
-
 | **[Trovata](https://trovata.io)** | **~$150M+ Est. Valuation** ($43M+ raised; JPMorgan & Wells Fargo backed) | ⚡ API-native multi-bank cash management, natural-language AI treasury assistant, and automated cash forecasting. | Direct commercial bank APIs, Open Banking, BAI2/MT940, NetSuite | **~$24,000–$60,000/yr** (Mid-market API-first subscription tiers) | **No permanent free tier**; rapid sandbox walkthrough & bank API readiness audit |
-
 | **[Tesorio](https://tesorio.com)** | **~$75M+ Est. Valuation** ($24M+ raised, Series B) | 🔄 Connected Financial Operations platform unifying AI cash flow forecasting with automated AR collections. | NetSuite, SAP, Salesforce, Stripe, multi-bank feeds | **Quote-based** (Starts ~$18,000–$36,000+/yr based on invoice & ERP volume) | **No permanent free tier**; tailored AR & cash flow forecast assessment demo |
-
 | **[Cashforce (TIS)](https://tispayments.com)** | **~$350M–$500M Parent Scale** (Acquired by Treasury Intelligence Solutions) | 🧠 Working capital analytics and AI-powered cash flow forecasting engine integrated into TIS's global payment hub. | 11,000+ global banks via TIS, SWIFT, SAP, Oracle, Dynamics | **Quote-based** (Starts ~$35,000+/yr within TIS Cash Flow & Payment suite) | **No permanent free tier**; 30-day proof-of-value sandbox for enterprise evaluations |
-
 | **[Float](https://floatapp.com)** | **Bootstrapped / Profitable** (~$5M+ ARR, UK-based) | 📈 Visual short-to-medium-term cash flow forecasting, scenario modeling, and budget-vs-actuals tracking for SMEs. | QuickBooks Online, Xero, FreeAgent | **$59/month** (Essential plan; $99/mo Pro; $199/mo Enterprise, billed annually) | **14-day free trial** with full access to live accounting sync and scenario builder |
-
 | **[Pulse](https://pulseapp.com)** | **Bootstrapped / Indie** (Profitable SMB SaaS) | 💓 Straightforward daily/weekly cash flow projection, scenario testing, and financial clarity for small businesses. | QuickBooks Online (or standalone manual/CSV cash ledger) | **$29/month** (Solo plan for 1 user & 1 account; $59/mo Small Business) | **30-day free trial** with full access to cash flow projections and reporting |
-
 
 
 ---

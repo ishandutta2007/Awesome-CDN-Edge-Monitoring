@@ -183,4 +183,4 @@ An exhaustive directory of open-source ERP systems, programmable ledgers, self-h
 
 
 
-Every repository below is **sorted by live GitHub Stars_Count in descending order** and features a social Stars_Badge directly linking to its stargazers page:
+Every repository below is **sorted by live GitHub_Stars_Count in descending order** and features a social Stars_Badge directly linking to its stargazers page:
